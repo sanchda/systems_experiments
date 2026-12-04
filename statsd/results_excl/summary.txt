@@ -1,0 +1,12 @@
+base r1 lost_inferred=0 t0_runq_wait_ms=31.69 stalls>=1ms=0 stalls>=0.5ms=0
+excl r1 lost_inferred=0 t0_runq_wait_ms=41.14 stalls>=1ms=0 stalls>=0.5ms=0
+base r2 lost_inferred=0 t0_runq_wait_ms=46.23 stalls>=1ms=2 stalls>=0.5ms=3
+excl r2 lost_inferred=0 t0_runq_wait_ms=42.27 stalls>=1ms=1 stalls>=0.5ms=4
+base r3 lost_inferred=0 t0_runq_wait_ms=28.01 stalls>=1ms=1 stalls>=0.5ms=3
+excl r3 lost_inferred=0 t0_runq_wait_ms=33.96 stalls>=1ms=0 stalls>=0.5ms=0
+base r4 lost_inferred=0 t0_runq_wait_ms=39.55 stalls>=1ms=1 stalls>=0.5ms=2
+excl r4 lost_inferred=0 t0_runq_wait_ms=42.17 stalls>=1ms=0 stalls>=0.5ms=2
+base r5 lost_inferred=0 t0_runq_wait_ms=36.90 stalls>=1ms=3 stalls>=0.5ms=3
+excl r5 lost_inferred=0 t0_runq_wait_ms=24.96 stalls>=1ms=0 stalls>=0.5ms=0
+base r6 lost_inferred=166 t0_runq_wait_ms=41.45 stalls>=1ms=1 stalls>=0.5ms=6
+excl r6 lost_inferred=0 t0_runq_wait_ms=35.89 stalls>=1ms=1 stalls>=0.5ms=2

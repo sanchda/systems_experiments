@@ -1,0 +1,113 @@
+null-transport baseline (client alone), ns per metric user/sys: {'F.B': '36/2682', 'F.U': '109/1403', 'S.B': '6/1', 'S.U': '12/1'}
+
+=== scenario S: saturation (unpaced, ring never full) ===
+CPU ns per DELIVERED metric, mean of trials.  cli_* = all client processes summed, srv_* = the server.  'cli-gen' subtracts the load generator's own cost (null transport).
+layout k receiver       n  deliv% srv_user srv_sys cli_user cli_sys   total | cli-gen user   sys  total*
+B      1 ring_futex     3  100.0%       14      46       12      21      94 |            6    21      87
+B      1 ring_hybrid    3  100.0%       20      40       10      18      88 |            4    17      81
+B      1 ring_spin      3  100.0%      199      41        9      17     267 |            3    16     260
+B      1 udp_recv_25M   3  100.0%       11      61       11     120     203 |            4   119     196
+B      1 uds_recv       3  100.0%       14      59        9      63     145 |            3    62     138
+B      4 ring_futex     3  100.0%       13      69       12     215     309 |            6   214     302
+B      4 ring_hybrid    3  100.0%       39      71       15     253     378 |            9   252     371
+B      4 ring_spin      3  100.0%      254      58       13     228     553 |            6   227     546
+B      4 udp_recv_25M   3   77.3%       12      48       20     152     232 |           12   151     223
+B      4 uds_recv       3  100.0%       11      61       11     102     185 |            5   102     178
+U      1 ring_futex     3  100.0%       20      47       20      24     111 |            8    24      98
+U      1 ring_hybrid    3  100.0%       29      42       22      20     112 |           10    19      99
+U      1 ring_spin      3  100.0%      207      48       20      25     298 |            7    24     285
+U      1 udp_recv_25M   3  100.0%       79    1139      105    2127    3450 |           92  2127    3437
+U      1 uds_recv       3  100.0%       71    1034       61    1003    2169 |           49  1003    2156
+U      4 ring_futex     3  100.0%       21      67       32     302     423 |           20   302     410
+U      4 ring_hybrid    3  100.0%       63      76       36     304     478 |           24   303     465
+U      4 ring_spin      3  100.0%      271      55       33     217     575 |           21   216     562
+U      4 udp_recv_25M   3   69.3%       68     687      153    2719    3626 |          135  2717    3608
+U      4 uds_recv       3  100.0%       74    1784       72    3941    5871 |           60  3941    5858
+
+=== scenario F: fixed 150k metrics/s, 20 s, sleeping pacer ===
+CPU ns per DELIVERED metric, mean of trials.  cli_* = all client processes summed, srv_* = the server.  'cli-gen' subtracts the load generator's own cost (null transport).
+layout k receiver       n  deliv% srv_user srv_sys cli_user cli_sys   total | cli-gen user   sys  total* srv ucores cli ucores
+B      1 go_25M         3  100.0%       37    6635       32    4303   11008 |            0  1621    8293    1000778     650358
+B      1 ring_futex     3  100.0%       36    1755       36    3147    4973 |            0   465    2255     268527     477497
+B      1 ring_hybrid    3  100.0%     1558    1464       40    3138    6199 |            3   456    3481     453228     476639
+B      1 ring_spin      3  100.0%     6831     126       63    2715    9736 |           26    33    7017    1043638     416695
+B      1 rust_mt_25M    3  100.0%      383    3501       34    3267    7185 |            0   585    4469     582654     495156
+B      1 udp_recv_25M   3  100.0%       35    1716       28    3261    5040 |            0   579    2330     262725     493341
+B      1 uds_recv       3  100.0%       26    1763       27    3217    5033 |            0   535    2324     268409     486535
+B      4 go_25M         3  100.0%       45    6508       66    6513   13132 |           30  3831   10413     982953     986835
+B      4 ring_futex     3  100.0%       45    1709       91    4192    6036 |           54  1510    3318     263034     642428
+B      4 ring_hybrid    3  100.0%     1552    1387       97    4151    7186 |           61  1468    4468     440775     637194
+B      4 ring_spin      3  100.0%     6839     119      101    3716   10775 |           65  1034    8057    1043741     572531
+B      4 rust_mt_25M    3  100.0%      282    3417       69    4441    8210 |           33  1759    5491     554897     676528
+B      4 udp_recv_25M   3  100.0%       24    1738       71    4381    6214 |           34  1699    3495     264360     667692
+B      4 uds_recv       3  100.0%       22    1813       66    4213    6114 |           29  1531    3395     275234     641777
+U      1 go_25M         3  100.0%      364    6291      157    4054   10866 |           48  2651    9355     998305     631666
+U      1 ring_futex     3  100.0%       36    1437       52    2056    3581 |            0   653    2126     220871     316290
+U      1 ring_hybrid    3  100.0%      592    1922      128    1888    4530 |           19   485    3018     377191     302318
+U      1 ring_spin      3  100.0%     6774     130       51    1734    8689 |            0   331    7235    1035589     267769
+U      1 rust_mt_25M    3  100.0%      648    3990       92    4519    9249 |            0  3116    7753     695646     691684
+U      1 udp_recv_25M   3  100.0%       71    2122      172    3705    6069 |           63  2301    4557     328872     581445
+U      1 uds_recv       3  100.0%      151    2093      165    2530    4939 |           57  1127    3427     336590     404257
+U      4 go_25M         3  100.0%      356    6064      163    5463   12046 |           54  4060   10534     963020     844010
+U      4 ring_futex     3  100.0%       65    1114      251    2289    3719 |          142   885    2207     176946     380951
+U      4 ring_hybrid    3  100.0%      681    1071      208    2259    4219 |           99   855    2707     262809     370028
+U      4 ring_spin      3  100.0%     6727     158      269    2032    9186 |          161   629    7675    1032750     345290
+U      4 rust_mt_25M    3  100.0%      571    3363      188    6089   10211 |           79  4686    8699     590210     941556
+U      4 udp_recv_25M   3  100.0%       91    2009      182    5079    7362 |           74  3676    5850     315091     789248
+U      4 uds_recv       3  100.0%       72    1892      172    3306    5442 |           64  1903    3931     294583     521809
+
+=== scenario S: CPU CYCLES per delivered metric (hardware counters: cycles:u / cycles:k), mean of trials ===
+Cycles count only instructions the guest actually executed; the time columns above also include time the VM spent in timer/HLT exits.
+layout k receiver         srv_u  srv_k   cli_u  cli_k   total    ctxsw/1k metrics srv   cli
+B      1 ring_futex          37    108      31     47     223                     0.1   0.0
+B      1 ring_hybrid         52    105      32     47     237                     0.0   0.0
+B      1 ring_spin          615    107      30     43     795                     0.0   0.0
+B      1 udp_recv_25M        26    108      23    352     509                     0.5   0.0
+B      1 uds_recv            27    145      21    169     362                     0.2   0.1
+B      4 ring_futex          40    131      44    450     665                     0.4   0.8
+B      4 ring_hybrid        121    151      46    570     887                     0.3   0.9
+B      4 ring_spin          781    173      44    519    1517                     0.0   0.8
+B      4 udp_recv_25M        28    126      37    456     648                     0.1   0.0
+B      4 uds_recv            27    153      25    217     421                     0.0   0.5
+U      1 ring_futex          69    104      69     60     301                     0.1   0.0
+U      1 ring_hybrid         78    104      65     54     301                     0.1   0.0
+U      1 ring_spin          642    132      66     62     902                     0.1   0.0
+U      1 udp_recv_25M       116   2347     182   6366    9010                     7.9   0.0
+U      1 uds_recv           130   3176     111   3117    6534                     0.4   0.3
+U      4 ring_futex          63    128     107    590     887                     0.4   1.5
+U      4 ring_hybrid        193    162     101    628    1084                     0.3   1.4
+U      4 ring_spin          840    148     102    399    1488                     0.0   1.2
+U      4 udp_recv_25M       112   2163     258   8624   11157                     0.2   0.0
+U      4 uds_recv           137   4520     145   8683   13486                     0.2  21.9
+
+=== scenario F: CPU CYCLES per delivered metric (hardware counters: cycles:u / cycles:k), mean of trials ===
+Cycles count only instructions the guest actually executed; the time columns above also include time the VM spent in timer/HLT exits.
+layout k receiver         srv_u  srv_k   cli_u  cli_k   total    ctxsw/1k metrics srv   cli
+B      1 go_25M             184    860      77   6367    7488                    22.2  17.1
+B      1 ring_futex         116    619     109    712    1557                    27.7  25.9
+B      1 ring_hybrid       4457    592     121    748    5918                    25.7  25.6
+B      1 ring_spin        21307    250     137    573   22267                     0.7  28.8
+B      1 rust_mt_25M        876   1180      82   1228    3366                    50.0  24.7
+B      1 udp_recv_25M        59    598      80   1171    1907                    27.3  24.9
+B      1 uds_recv            58    671      75    880    1685                    27.5  25.2
+B      4 go_25M             192    962     159   9516   10829                    22.1  43.5
+B      4 ring_futex         120    619     249   1393    2380                    26.5  43.6
+B      4 ring_hybrid       4529    615     266   1409    6818                    22.4  43.6
+B      4 ring_spin        21160    276     267   1206   22909                     0.7  43.5
+B      4 rust_mt_25M        833   1156     159   2181    4329                    47.4  43.5
+B      4 udp_recv_25M        53    616     157   2044    2870                    27.1  43.5
+B      4 uds_recv            55    713     153   1512    2433                    28.5  43.5
+U      1 go_25M            1052   2803     214   8822   12891                    18.9  15.6
+U      1 ring_futex         140    570     160    634    1504                    20.7  20.0
+U      1 ring_hybrid       3399    602     177    602    4780                    20.6  20.0
+U      1 ring_spin        20882    339     267    606   22094                     1.1  20.3
+U      1 rust_mt_25M       1639   3157     223   8724   13742                    48.9  14.1
+U      1 udp_recv_25M       145   2587     227   6534    9492                    23.2  17.8
+U      1 uds_recv           173   3029     168   2883    6253                    20.6  19.7
+U      4 go_25M            1035   2877     278  10265   14456                    19.2  20.0
+U      4 ring_futex         142    510     253    886    1792                    15.0  20.2
+U      4 ring_hybrid       2388    466     249    845    3947                    13.2  20.3
+U      4 ring_spin        20819    310     337    778   22244                     1.2  20.2
+U      4 rust_mt_25M       1574   3285     277  11211   16346                    36.5  20.0
+U      4 udp_recv_25M       149   2898     287   8535   11868                    18.9  20.0
+U      4 uds_recv           170   3370     218   3677    7435                    12.7  20.0

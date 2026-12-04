@@ -1,0 +1,10 @@
+# started on Fri Dec  4 14:07:44 2026
+
+275.35,msec,task-clock,275351047,100.00,0.911,CPUs utilized
+9419000,ns,user_time,9419000,100.00,34.207,M/sec
+189443000,ns,system_time,189443000,100.00,688.005,M/sec
+31402624,,cycles:u,275351047,100.00,,
+429905628,,cycles:k,275351047,100.00,,
+59890577,,instructions:u,275351047,100.00,1.91,insn per cycle
+80783345,,instructions:k,275351047,100.00,0.19,insn per cycle
+727,,context-switches,275351047,100.00,2.640,K/sec

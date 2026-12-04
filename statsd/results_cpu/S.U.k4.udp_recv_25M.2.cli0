@@ -1,0 +1,1 @@
+cli metrics=750000 dgrams=750000 eagain_metrics=0 secs=1.263 metric_per_s=593929 dgram_per_s=593929 avg_line=60.1

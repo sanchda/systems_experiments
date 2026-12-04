@@ -1,0 +1,6 @@
+[package]
+name = "tokio_reader"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+tokio = { version = "=1.38.2", features = ["net", "rt", "time", "macros", "rt-multi-thread"] }

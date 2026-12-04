@@ -1,0 +1,1 @@
+srv dgrams=260842 bytes=360831379 metrics=5999356 calls=260842 drops=28 secs=0.465 dgram_per_s=561122 metric_per_s=12905791 rcvbuf_eff=212992 t0_oncpu_ms=338.5 t0_runq_wait_ms=0.93 t0_slices=15119

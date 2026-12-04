@@ -1,0 +1,1623 @@
+          server-3136    [003] d..2.    91.140002: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140003: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140006: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140007: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140008: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140009: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140010: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140013: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140015: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140016: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140016: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140017: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140019: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140023: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140026: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140029: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140030: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140031: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140031: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140035: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140036: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140041: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140043: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140044: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140045: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140046: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140049: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140049: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140053: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140054: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140054: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140056: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140057: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140060: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140061: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140062: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140063: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140063: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140065: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140069: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140073: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140076: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140077: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140077: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140078: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140081: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140083: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140088: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140090: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140090: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140092: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140093: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140096: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140096: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140100: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140101: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140101: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140103: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140104: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140107: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140108: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140109: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140109: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140110: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140112: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140116: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140120: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140123: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140123: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140124: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140125: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140128: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140129: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140135: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140136: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140137: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140139: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140140: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140143: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140143: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140146: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140148: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140149: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140149: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140150: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140152: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140156: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140160: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140163: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140163: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140164: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140164: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140168: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140169: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140173: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140176: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140177: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140178: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140179: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140182: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140183: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140186: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140187: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140188: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140189: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140190: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140193: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140195: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140196: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140196: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140197: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140200: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140203: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140207: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140209: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140210: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140211: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140212: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140215: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140216: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140221: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140223: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140224: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140225: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140226: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140229: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140230: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140233: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140235: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140235: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140236: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140237: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140239: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140243: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140247: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140249: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140250: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140251: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140252: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140255: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140256: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140262: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140263: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140264: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140265: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140266: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140269: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140270: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140273: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140275: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140275: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140276: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140277: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140278: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140283: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140287: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140289: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140290: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140291: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140291: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140295: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140296: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140300: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140303: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140303: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140305: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140306: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140309: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140309: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140313: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140314: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140314: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140316: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140317: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140320: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140322: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140322: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140323: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140323: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140326: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140329: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140333: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140336: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140337: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140338: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140339: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140342: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140343: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140346: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140347: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140348: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140350: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140350: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140353: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140355: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140355: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140356: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140357: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140359: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140363: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140367: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140369: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140370: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140371: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140372: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140375: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140376: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140379: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140380: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140381: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140383: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140384: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140386: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140388: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140389: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140389: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140390: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140392: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140396: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140400: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140403: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140403: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140405: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140405: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140409: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140409: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140413: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140414: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140415: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140416: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140417: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140420: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140422: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140422: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140423: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140423: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140426: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140429: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140433: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140436: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140437: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140437: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140438: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140441: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140443: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140447: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140449: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140450: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140452: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140452: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140456: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140456: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140460: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140460: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140461: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140463: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140463: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140466: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140468: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140469: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140469: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140470: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140472: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140476: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140480: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140483: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140483: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140484: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140485: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140488: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140489: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140493: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140496: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140497: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140498: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140499: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140503: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140503: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140506: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140507: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140508: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140510: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140510: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140513: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140515: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140515: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140516: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140517: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140519: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140523: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140527: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140529: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140530: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140531: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140531: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140535: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140536: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140542: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140543: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140544: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140546: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140546: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140549: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140550: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140553: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140555: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140555: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140556: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140557: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140559: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140563: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140566: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140569: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140570: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140571: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140571: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140575: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140576: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140580: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140583: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140583: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140586: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140587: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140589: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140590: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140594: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140596: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140603: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140605: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140605: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140609: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140610: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140614: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.140616: softirq_entry: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.140616: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140616: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140623: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140623: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140629: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140631: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140632: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dN.2.    91.140632: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140633: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140635: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140636: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140639: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140643: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.140643: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140643: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.140643: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140647: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140649: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140653: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140656: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140657: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140660: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140661: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] d.h..    91.140665: hrtimer_expire_entry: hrtimer=00000000122850a9 function=tick_nohz_highres_handler now=90517005517
+          server-3136    [003] d.h1.    91.140669: hrtimer_expire_entry: hrtimer=00000000dc90d3a5 function=tick_nohz_highres_handler now=90517009204
+          client-3138    [001] ..s1.    91.140672: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140672: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140674: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140674: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] ..s1.    91.140675: softirq_entry: vec=7 [action=SCHED]
+          server-3136    [003] ..s1.    91.140676: softirq_exit: vec=7 [action=SCHED]
+          client-3138    [001] ..s1.    91.140676: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140677: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140683: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140683: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140687: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140689: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140693: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140696: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140697: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140703: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140703: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140707: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140708: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140709: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140710: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140714: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140716: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140720: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140723: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140723: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140725: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140725: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140729: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140729: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140733: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140744: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140745: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140746: softirq_entry: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140746: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.140747: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.140747: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140749: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140750: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140753: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140756: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140760: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140763: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140763: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140765: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140765: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140769: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140770: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140776: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140776: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140783: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140783: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140786: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140789: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140790: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140790: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140792: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140796: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140796: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140799: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140803: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140807: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140810: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140810: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140812: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140813: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140816: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140816: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140820: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140821: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140821: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140823: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140824: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140827: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140828: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140829: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140829: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140830: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140832: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140836: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140840: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140843: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140843: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140845: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140846: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140849: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140850: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140853: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140855: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140855: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140856: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140857: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140859: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140863: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140867: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140869: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140870: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140875: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.140876: softirq_entry: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.140876: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140876: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140881: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140883: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140889: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140891: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140891: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140893: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140894: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140896: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140896: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140898: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140903: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140907: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140910: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140910: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140911: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140912: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140915: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140916: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140920: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140920: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140921: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140923: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140923: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140927: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140928: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140929: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140929: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140930: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140932: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140936: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140940: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140943: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140943: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140945: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140946: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140949: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140950: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140955: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140956: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140960: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140962: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.140963: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140963: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.140963: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140969: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140970: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140973: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140976: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140977: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140977: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.140978: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.140983: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.140983: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140986: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140989: softirq_entry: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.140989: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.140990: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.140990: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.140996: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.140996: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.140999: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141001: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141002: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141003: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141003: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141008: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141009: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141017: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141019: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141020: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141023: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141023: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141024: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141025: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141029: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141030: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141034: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141036: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141043: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141044: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141045: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141048: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141049: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141049: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141050: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141056: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141056: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141060: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141061: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141062: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141063: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141063: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141065: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141069: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141073: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141076: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141077: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141078: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141078: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.141082: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141083: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141086: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141088: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141089: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141089: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141090: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141092: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141096: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141100: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141103: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141103: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141105: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141106: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141109: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141110: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141110: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dN.2.    91.141111: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141111: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.141113: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141116: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141120: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141123: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141123: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141126: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141126: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141129: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141130: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141133: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141135: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141135: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141136: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141137: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141139: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141143: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141147: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141149: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141150: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141153: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141154: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141156: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141156: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141158: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141163: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141167: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141169: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141170: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141173: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141175: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141176: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141176: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141183: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141183: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141187: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141189: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141194: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141197: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.141197: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141198: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.141199: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141204: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141206: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141207: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dN.2.    91.141208: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141209: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141211: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141212: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141215: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141218: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141225: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141229: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141230: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141233: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141234: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141237: softirq_entry: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141238: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.141238: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.141240: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141244: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141246: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141250: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141251: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141257: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141257: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141262: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141265: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.141266: softirq_entry: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.141266: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141267: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141271: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141271: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141277: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141278: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141282: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141285: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141285: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141288: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141290: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141291: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141291: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141297: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141298: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141302: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141304: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141309: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141313: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141314: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141317: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.141317: softirq_entry: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.141318: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141318: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141322: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141324: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141330: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141333: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141334: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141335: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141336: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141336: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141337: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141340: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141343: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141347: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141349: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141350: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141351: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141352: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.141356: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141356: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141360: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141361: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141361: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141363: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141363: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141367: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141369: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141378: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141380: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141380: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141383: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141383: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141384: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141386: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141389: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141390: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141392: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141396: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141400: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141403: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141403: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141407: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141408: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141409: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141410: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141416: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141418: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141420: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141423: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141423: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141429: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141430: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141431: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141432: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141436: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141437: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141442: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141443: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141446: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141449: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.141449: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141450: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.141450: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141456: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141457: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141460: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141463: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141463: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141469: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141470: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141471: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141473: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141476: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141476: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141483: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141483: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141488: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141489: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141490: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dN.2.    91.141492: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141492: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.141495: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141496: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141500: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141503: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141503: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141509: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141510: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141510: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141511: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.141516: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141516: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141519: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141521: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141521: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141523: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141523: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141525: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141529: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141533: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141536: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141537: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141540: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141541: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141543: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141543: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141549: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141550: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141553: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141556: softirq_entry: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141557: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.141557: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.141558: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141563: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141563: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141563: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dN.2.    91.141564: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141564: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.141567: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141569: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141573: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141576: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141577: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141578: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141579: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.141583: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141583: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141586: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141587: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141588: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141589: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141590: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141593: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141595: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141596: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141596: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141597: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141599: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141603: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141607: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141609: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141610: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141613: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141614: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141616: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141616: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141618: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141623: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141627: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141629: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141630: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141634: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141635: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141636: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141636: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141642: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141643: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141646: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141648: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141649: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141649: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141650: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141653: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141656: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141660: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] d.h..    91.141668: hrtimer_expire_entry: hrtimer=00000000122850a9 function=tick_nohz_highres_handler now=90518007616
+          <idle>-0       [003] dNh2.    91.141673: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] dNh1.    91.141677: hrtimer_expire_entry: hrtimer=00000000dc90d3a5 function=tick_nohz_highres_handler now=90518017124
+          client-3138    [001] ..s1.    91.141685: softirq_entry: vec=3 [action=NET_RX]
+          <idle>-0       [003] .Ns1.    91.141685: softirq_entry: vec=7 [action=SCHED]
+          client-3138    [001] ..s1.    91.141686: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] .Ns1.    91.141686: softirq_exit: vec=7 [action=SCHED]
+          <idle>-0       [003] d..2.    91.141688: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141690: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141691: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141694: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141695: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141700: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141700: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141701: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141703: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141703: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141709: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141709: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141709: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.141712: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141712: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141717: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141719: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141720: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141720: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141721: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141724: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141725: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141728: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141728: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141733: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141749: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141751: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141752: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141753: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141755: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141756: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141762: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141766: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141767: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141768: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141769: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141769: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141770: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141773: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141774: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141777: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141778: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141779: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141780: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141781: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141785: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141786: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141786: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141788: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141789: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141793: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141793: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141794: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141796: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141796: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141803: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141805: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141806: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141809: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141810: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141811: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141812: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141812: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141813: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141816: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141817: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141820: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141821: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141823: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141823: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141829: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141829: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141830: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141832: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141832: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          <idle>-0       [003] dNh2.    91.141837: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.141837: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.141838: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.141840: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141841: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141849: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141852: softirq_entry: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141853: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.141853: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.141853: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141856: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141857: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141861: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141863: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141864: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141864: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141865: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141867: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141868: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141875: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141878: softirq_entry: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141879: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.141879: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.141879: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141882: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141884: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141888: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141890: softirq_entry: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141891: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.141891: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.141892: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141892: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141893: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141894: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141895: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141896: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141897: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141898: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141899: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141900: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141901: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141903: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141903: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141908: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141909: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141917: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141918: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141919: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141921: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141922: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141923: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141923: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141927: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141929: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141933: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141936: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141937: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141939: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141940: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141943: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141944: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141946: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141948: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141949: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141950: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141951: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141952: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141957: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141963: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141967: softirq_entry: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141968: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.141968: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.141969: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141971: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141972: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141977: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141978: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141985: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141989: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141990: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.141991: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.141992: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.141993: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.141994: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.141996: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.141998: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142004: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.142007: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.142008: softirq_entry: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.142008: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.142009: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.142011: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.142012: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142019: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142022: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142023: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.142024: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.142025: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.142026: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142027: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.142029: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.142031: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142037: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142040: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142041: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.142042: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.142043: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.142044: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142044: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.142047: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.142049: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142054: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142056: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142057: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.142061: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.142062: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.142063: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142063: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.142069: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.142069: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142073: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.142075: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.142076: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.142076: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142077: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.142080: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.142083: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142087: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142090: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142090: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.142091: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.142092: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.142095: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.142096: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142101: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142104: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142105: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.142106: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.142107: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.142110: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.142111: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142118: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142121: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142122: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.142122: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.142123: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.142125: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.142126: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.142127: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dN.2.    91.142127: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.142128: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.142130: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.142131: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142136: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142140: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142141: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.142142: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.142144: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.142144: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142145: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142150: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.142151: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.142154: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142156: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142157: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.142158: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.142159: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.142162: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.142163: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142166: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.142167: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.142168: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.142170: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.142170: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.142173: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.142175: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.142176: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.142176: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142177: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.142179: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.142183: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142188: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142191: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142192: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.142193: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.142194: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          server-3136    [003] d..2.    91.142197: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.142198: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142205: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142208: softirq_entry: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.142209: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.142210: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.142211: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.142213: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142214: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142217: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.142218: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.142224: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.142227: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.142227: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142227: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.142228: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.142229: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142230: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142236: softirq_entry: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.142237: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.142240: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142243: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142243: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.142244: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          <idle>-0       [003] d..2.    91.142245: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.142249: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142250: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] d..2.    91.142252: sched_switch: prev_comm=server prev_pid=3136 prev_prio=120 prev_state=S ==> next_comm=swapper/3 next_pid=0 next_prio=120
+          client-3138    [001] ..s1.    91.142256: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142260: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142263: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142263: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142269: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142270: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142276: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142276: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142283: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142284: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142289: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142290: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142296: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142296: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142303: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142303: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142309: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142310: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142316: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142316: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142323: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142323: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142329: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142330: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142336: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142337: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142343: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142343: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142349: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142350: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142356: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142357: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142363: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142363: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142369: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142370: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142376: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142377: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142383: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142383: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142389: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142390: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142396: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142397: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142403: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142403: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142410: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142410: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142416: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142417: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142423: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142423: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142430: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142430: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142436: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142437: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142443: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142443: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142449: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142450: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142456: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142457: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142463: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142463: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142470: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142471: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142476: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142477: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142483: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142483: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142489: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142490: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142496: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142496: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142503: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142503: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142509: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142510: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142516: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142517: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142523: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142523: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142529: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142530: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142536: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142537: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142543: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142543: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142549: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142550: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142556: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142557: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142563: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142564: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142570: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142570: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142576: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142577: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142583: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142583: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142590: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142590: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142596: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142597: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142603: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142603: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142609: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142610: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142616: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142616: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142623: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142623: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142629: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142630: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142636: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142637: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142643: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142643: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142649: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142650: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142656: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142656: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] d.h..    91.142669: hrtimer_expire_entry: hrtimer=00000000122850a9 function=tick_nohz_highres_handler now=90519008883
+          client-3138    [001] ..s1.    91.142677: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142677: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142679: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142680: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142681: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142682: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142683: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142683: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142689: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142690: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142696: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142696: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142703: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142703: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142709: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142710: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142717: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142717: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142723: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142723: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142730: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142730: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142751: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142752: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142754: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142754: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142756: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142756: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142758: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142758: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142763: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142763: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142770: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142770: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142776: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142777: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142783: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142783: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142789: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142790: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142796: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142797: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142803: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142803: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142809: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142810: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142816: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142817: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142823: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142823: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142829: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142830: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142836: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142837: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142843: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142843: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142849: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142850: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142856: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142857: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142864: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142864: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142870: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142870: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142876: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142877: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142883: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142883: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142889: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142890: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142896: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142897: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142903: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142903: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142909: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142910: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142916: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142916: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142923: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142923: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142930: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142930: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142936: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142937: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142943: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142943: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142949: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142950: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142956: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142957: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142963: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142963: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142970: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142970: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142976: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142977: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142983: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142983: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142989: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142990: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142996: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.142997: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143003: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143003: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143010: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143010: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143016: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143016: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143029: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143029: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143031: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143031: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143036: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143037: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143043: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143043: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143049: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143050: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143056: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143056: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143063: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143063: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143069: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143070: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143076: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143077: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143083: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143083: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143089: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143090: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143096: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143097: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143103: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143103: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143109: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143110: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143116: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143117: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143123: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143123: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143129: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143130: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143136: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143137: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143143: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143143: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143149: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143150: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143156: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143157: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143163: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143163: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143170: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143170: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143178: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143178: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143183: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143183: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143189: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143190: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143196: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143197: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143203: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143203: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143209: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143210: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143216: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143216: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143223: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143223: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143229: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143230: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143236: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143236: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143243: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143243: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143249: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143250: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143256: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143256: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143263: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143263: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143269: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143270: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143276: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143277: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143283: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143283: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143289: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143290: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143296: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143297: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143303: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143303: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143309: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143310: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143316: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143316: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143323: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143323: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143331: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143331: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143336: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143337: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143343: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143343: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143349: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143350: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143356: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143357: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143363: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143363: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143369: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143370: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143376: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143376: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143383: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143383: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143390: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143390: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143396: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143397: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143403: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143403: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143409: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143410: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143416: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143417: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143423: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143423: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143429: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143430: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143436: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143437: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143443: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143443: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143449: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143451: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143456: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143457: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143463: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143463: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143469: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143470: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143476: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143477: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143484: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143485: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143489: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143490: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143496: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143496: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143503: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143503: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143509: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143510: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143516: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143517: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143523: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143523: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143529: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143530: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143536: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143537: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143543: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143543: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143549: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143550: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143556: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143556: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143563: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143563: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143569: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143570: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143576: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143577: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143583: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143583: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143589: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143590: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143598: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143598: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143603: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143603: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143609: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143610: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143616: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143617: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143623: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143623: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143629: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143630: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143638: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143638: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143643: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143643: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143649: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143650: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143656: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143657: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] d.h..    91.143667: hrtimer_expire_entry: hrtimer=00000000122850a9 function=tick_nohz_highres_handler now=90520006914
+          client-3138    [001] ..s1.    91.143681: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143681: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143683: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143683: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143685: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143685: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143687: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143687: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143689: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143690: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [000] ..s1.    91.143695: softirq_entry: vec=7 [action=SCHED]
+          client-3138    [001] ..s1.    91.143696: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143697: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143703: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143703: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143709: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143710: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [000] ..s1.    91.143712: softirq_exit: vec=7 [action=SCHED]
+          client-3138    [001] ..s1.    91.143716: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143717: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143723: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143723: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143729: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143730: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143747: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143748: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143749: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143750: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143751: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143752: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143756: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143756: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143763: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143763: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143769: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143770: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143776: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143777: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143783: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143783: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143789: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143790: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143796: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143797: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143803: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143803: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143809: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143810: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh2.    91.143816: sched_wakeup: comm=server pid=3136 prio=120 target_cpu=003
+          client-3138    [001] ..s1.    91.143816: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143817: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143823: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143823: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] dNh1.    91.143824: hrtimer_expire_entry: hrtimer=00000000dc90d3a5 function=tick_nohz_highres_handler now=90520163906
+          client-3138    [001] ..s1.    91.143829: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143830: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] .Ns1.    91.143833: softirq_entry: vec=7 [action=SCHED]
+          <idle>-0       [003] .Ns1.    91.143835: softirq_exit: vec=7 [action=SCHED]
+          client-3138    [001] ..s1.    91.143836: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143837: softirq_exit: vec=3 [action=NET_RX]
+          <idle>-0       [003] d..2.    91.143838: sched_switch: prev_comm=swapper/3 prev_pid=0 prev_prio=120 prev_state=R ==> next_comm=server next_pid=3136 next_prio=120
+          client-3138    [001] ..s1.    91.143843: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143843: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143849: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143850: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143856: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143857: softirq_exit: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143863: softirq_entry: vec=3 [action=NET_RX]
+          client-3138    [001] ..s1.    91.143863: softirq_exit: vec=3 [action=NET_RX]
+          server-3136    [003] .....    91.143865: tracing_mark_write: STALL recv_gap_ns=1597423

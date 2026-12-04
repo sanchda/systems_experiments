@@ -1,0 +1,2 @@
+srv dgrams=3000000 bytes=160888890 metrics=3000000 calls=2969237 drops=0 secs=19.999 dgram_per_s=150004 metric_per_s=150004 ring_bytes=16777216 ring_produced=3000000 ring_dropped=0 ring_sleeps=69 ring_doorbells=206 t0_oncpu_ms=20309.1 t0_runq_wait_ms=0.13 t0_slices=71
+seq rx=3000000 lost_inferred=0 loss_runs=0 reordered=0 lat_p50_us=6.9 lat_p99_us=15.4 lat_max_us=280.1

@@ -4,3 +4,9 @@ probe
 agg
 who
 jitter
+readers/go_reader
+readers/rust_reader
+readers/rust/target
+readers/rust/Cargo.lock
+readers/rust_mt_reader
+ring_test

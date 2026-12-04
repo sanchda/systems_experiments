@@ -1,0 +1,1 @@
+cli metrics=2993426 dgrams=113697 eagain_metrics=6574 secs=20.000 metric_per_s=149671 dgram_per_s=5685 avg_line=60.1 pace_late_max_us=212.7 sends_late_50us=140

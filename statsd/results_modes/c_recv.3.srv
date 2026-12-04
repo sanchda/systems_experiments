@@ -1,0 +1,2 @@
+srv dgrams=2999468 bytes=157860753 metrics=2999468 calls=2999468 drops=532 secs=20.005 dgram_per_s=149937 metric_per_s=149937 t0_oncpu_ms=7492.5 t0_runq_wait_ms=54.64 t0_slices=1458125
+seq rx=2999468 lost_inferred=532 loss_runs=4 reordered=0
