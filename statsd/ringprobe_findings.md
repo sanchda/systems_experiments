@@ -133,7 +133,7 @@ Sources: Agner Fog, *The microarchitecture of Intel, AMD, and VIA CPUs* (manual 
 * This fits "stores and RFOs trigger the streamer, which fetches the other thread's upcoming lines in a shared state, and the writer then has to upgrade them" (the `change_to_x` counter at ~0.9 per record with adjacent writers). It is still an analogy: the Intel text describes Intel parts, I read no AMD document for Zen 2's prefetcher, and I could not disable the prefetchers in the guest to test it. The next steps would be the AMD Software Optimization Guide for family 17h (prefetch distance, whether stores train it) and, on hardware where the prefetcher MSRs are writable, switching the streamer off and rerunning the D sweep. If the ramp disappears, the prefetcher is the cause.
 * Practical reading: producers' concurrent write regions should be at least about 24 lines (1.5 KB) apart, and since the prefetcher does not cross a 4K page, one page per producer would be a clean choice for a sharded layout.
 
-## Per-CPU rings: prototype (`ringpercpu.c`, `debug/run_percpu.sh`, `results_ringprobe/percpu.log`)
+## Per-CPU rings: first prototype, producers as threads (`ringpercpu.c` at the time, `debug/run_percpu.sh`, `results_ringprobe/percpu.log`)
 
 The design: one ring per CPU; a producer pushes with the real, unmodified `ring_push()` to the ring of the CPU it is on (`sched_getcpu()`, 3.5 ns per call here via rseq in glibc 2.39). The CAS stays, so a thread preempted or migrated between the CPU lookup and the push is still correct. One consumer sweeps all rings, at most 64 records per ring per pass. When idle it sleeps in one `futex_waitv` over every ring's doorbell (Linux 5.16+), with the existing `sleeping`/doorbell protocol unchanged on each ring. Producers are threads, each with its own handle per ring; each record carries (producer, sequence) so the consumer can count reordering. `-n 1` is the shared-ring baseline in the same code. Pinned producers on CPUs 4-7, consumer on CPU 3, 20M records, 5 interleaved runs, M records/s (min / median / max):
 
@@ -157,3 +157,95 @@ The design: one ring per CPU; a producer pushes with the real, unmodified `ring_
 * Forced migration, shared ring vs per-CPU: 8.8M vs 57M at every 1000 records.
 
 **Not tested:** separate processes as producers (threads here; the rings and doorbells are in shared files, so nothing in the design depends on it, but the page-fault and mapping costs differ); more than 4 producers; the consumer's full per-record work at higher rates; behaviour with CPU hotplug or `cpuset` limits (a container that sees fewer CPUs than the host numbers them by host CPU id, so the ring index needs a cap or a map); dead-producer holes (a hole in one ring blocks that ring, and the dead owner can't be identified, unlike per-thread rings).
+
+## Separate producer processes, and block claims (`ringpercpu.c` rewritten, `debug/run_blocks.sh`, `debug/blocks_summary.py`)
+
+Everything above used producer threads. Producers are now separate forked processes (each opens the ring files itself, as the real client does), and the consumer does no parsing: it walks records with `ring_next`, counts them and releases. 5 interleaved runs per cell, consumer on CPU 3, producers on CPUs 4,5,6,7,0,1; M records/s as median [min-max]. Logs `blocks_A.log`, `blocks_B.log`, `blocks_C.log`, `claim_proc.log`.
+
+### Layouts, processes (A)
+
+| layout | k=1 | k=2 | k=3 | k=4 | k=6 |
+|---|---|---|---|---|---|
+| one shared ring, claim per record | 12.7 [12.6-33.9] | 7.4 [7.1-20.9] | 8.1 [6.7-11.3] | 9.4 [6.5-9.5] | 9.5 [8.5-11.3] |
+| one shared ring, 4 KB blocks | 13.1 [12.5-33.8] | 49.9 [30.0-92.7] | 85.7 [59.4-112.8] | 77.6 [68.5-103.5] | 101.8 [100.4-103.5] |
+| 8 per-CPU rings, claim per record | 13.8 [13.0-36.2] | 96.4 [74.6-121.7] | 65.4 [60.5-105.1] | 63.1 [61.3-64.5] | 60.0 [57.4-63.5] |
+| a private ring per producer | 14.1 [13.4-39.8] | 104.2 [81.5-145.8] | 64.3 [58.3-93.3] | 63.0 [61.5-70.5] | 65.9 [62.6-70.0] |
+
+* Processes behave like threads: a shared ring drops from ~13M with one producer to 7-10M with 2 to 6, and per-CPU or private rings remove the drop.
+* The one-producer cell is bimodal (12.6 or 34M in the same configuration) for all four layouts, the consumer-caught-up state seen before.
+* **Per-CPU and private rings plateau at 60-65M from three producers up; one shared ring with 4 KB blocks reaches 78-102M.** So the sweep over several rings costs the consumer more than reading one contiguous ring does, at least in this harness (it releases and re-reads each ring's `tail` per pass of at most 64 records). I did not find the cause; a ring-per-CPU design should not be assumed to be the fastest at high producer counts. Per-CPU rings combined with blocks was not run, and it would not help while the consumer is the limit.
+
+### Block claims: block size sweep (B)
+
+A producer claims B cache lines (64 B each) with one CAS and writes its records into the block; when the next record does not fit, the rest of the block is filled with a pad record and a new block is claimed. Every block is 64-byte aligned (the cursor starts at a page boundary and moves in multiples of 64). Commit, fence and the doorbell check stay per record, so only the claim granularity changes. One shared ring, median [min-max]:
+
+| block | records per claim | pad | k=2 | k=4 | k=6 |
+|---|---|---|---|---|---|
+| per-record claim | 1 | 0% | 7.5 [7.3-10.4] | 9.4 [7.5-10.0] | 8.6 [8.4-9.9] |
+| 1 line (64 B) | 1 | 37.5% | 8.5 [7.6-8.9] | 10.1 [9.5-12.0] | 10.9 [10.2-11.2] |
+| 2 lines (128 B) | 3 | 0% | 23.6 [18.9-24.3] | 21.8 [20.3-35.1] | 24.9 [22.3-28.2] |
+| 4 lines (256 B) | 6 | 6.3% | 19.1 [18.5-19.4] | 25.6 [24.5-35.2] | 34.4 [30.2-36.4] |
+| 8 lines (512 B) | 12 | 6.3% | 23.4 [16.2-49.8] | 42.7 [37.1-49.3] | 65.4 [48.6-68.3] |
+| 16 lines (1 KB) | 25 | 2.3% | 52.7 [26.3-72.9] | 63.4 [61.3-70.2] | 83.9 [80.5-92.9] |
+| **32 lines (2 KB)** | 51 | 0% | 66.8 [20.5-85.2] | **100.0** [68.5-107.2] | 104.5 [98.6-116.0] |
+| 64 lines (4 KB) | 102 | 0.4% | 50.9 [38.3-77.2] | 86.9 [78.6-99.3] | 93.1 [82.3-104.4] |
+| 128 lines (8 KB) | 204 | 0.4% | 90.7 [22.6-136.8] | 102.7 [66.8-119.9] | 103.7 [83.3-120.0] |
+| 256 lines (16 KB) | 409 | 0.1% | 94.6 [45.1-126.9] | 73.4 [69.6-92.2] | 100.2 [71.4-124.8] |
+
+* Below about 2 KB, throughput rises with the number of records per claim (3 records: 22-25M, 12: 23-65M, 25: 53-84M). From 32 lines (about 50 records) it reaches ~100M and then stays flat, because the consumer, not the claim, is the limit (it processes at most 64 records per pass). The knee at 2 KB agrees with the distance result (writers 24-32 lines apart are fast) and with the 20-line streamer window in Intel's manual.
+* One line per block holds a single 40-byte record and wastes 37.5% of the ring for no gain.
+* Padding waste is under 3% from 1 KB up. Sizes that are not a multiple of 40 bytes waste the remainder of each block (6.3% at 256 B and 512 B).
+* The runs vary a lot (for example 8 KB at k=2: 22.6-136.8M). Always read the min-max.
+
+### Latency cost of blocks (C): paced 4 producers x 37.5k records/s, latency from send to receipt
+
+| block | no idle flush | pad block if next record is >20 us away |
+|---|---|---|
+| per-record claim | p50 0.5, p99 8.3, max 143 us | |
+| 512 B | p50 117, p99 317, max 579 us | p50 0.4, p99 15.5, max 159 us |
+| 4 KB | p50 924, p99 2691, max 2833 us | p50 0.5, p99 14.0, max 186 us |
+| 16 KB | p50 3672, p99 10791, max 10998 us | p50 0.5, p99 15.7, max 316 us |
+
+* A producer that has claimed a block and is slow to fill it holds back every record committed after it, so latency grows with block size (head-of-line blocking): the consumer stops at the first uncommitted slot. The cost is the time to fill the block at the producer's rate.
+* The fix is to give the block up when the producer goes idle. With a 20 us threshold the latency equals per-record claiming. At this rate (26.7 us between records per producer) it triggers on every record, so blocks degenerate to one record each and the ring is 92% padding; that is harmless because at 150k records/s in total there is no contention to avoid, but it wastes ring space, so a real implementation would size the idle threshold to the contention it is trying to avoid, or pad lazily.
+
+### Distance test with processes (`claim -F`)
+
+| writers' offset D (lines) | 0 | 8 | 16 | 24 | 32 | 64 |
+|---|---|---|---|---|---|---|
+| M units/s, median [min-max] of 5 | 13.2 [10.9-20.4] | 22.7 [17.0-26.3] | 35.7 [27.6-50.3] | 45.0 [29.2-55.5] | 50.4 [31.2-58.0] | 43.8 [28.3-53.8] |
+
+A shared cursor with each process writing sequentially into its own slice: 47.0 [35.0-49.7]; a private cursor with the same claimed-position writes: 93.0 [92.1-96.1]. The ramp is the same as with threads: the effect is not an artefact of sharing an address space.
+
+## Why: what the CPU documentation, the counters and the tests explain
+
+The machine is an EPYC Rome guest: CPUID family 17h model 49 (0x31), i.e. Zen 2. Each claim below is tagged **documented** (a vendor document says it), **measured** (our data) or **inferred** (our reasoning, not directly tested). Documents read: AMD *Software Optimization Guide for Family 17h Models 30h and Greater* (56305 rev 3.00), AMD's 2022 GDC Ryzen optimization slides, Agner Fog's microarchitecture manual and instruction tables, Intel's optimization manuals. I could not download AMD's Processor Programming Reference (the network blocks amd.com), so the exact PMC definitions I used for `change_to_x` are the event names from `perf list`, not AMD's text.
+
+### 1. Where the hand-off time comes from
+
+* **documented** The L3 is a victim cache shared by the four cores of a CCX; it keeps shadow tags for each L2, and a miss that hits another core's L2 in the same CCX is served as a cache-to-cache transfer (guide 2.6.4). A line needed from another CCX has to go through the I/O die, which AMD's guides do not give a latency for. Published Zen 2 measurements (AnandTech, Threadripper PRO review; not EPYC Rome and not a guest) are 17-18 ns inside a CCX and about 80-113 ns across CCXs.
+* **measured** `c2c_lat` one-way hand-off: about 45-60 ns on fast pairs and 210-250 ns on slow ones, and which pairs are slow changes between runs. Slower than the published figures, as expected for a VM, and it fits "the host moves vCPUs between CCXs (or sockets)". **inferred**: I cannot read the host topology, and the matrices are not clean cliques of four, so this remains a likely explanation for the bimodal run-to-run results, not a demonstrated one.
+* **documented** (Agner, Zen 2) An in-cache `LOCK CMPXCHG`/`LOCK XADD` costs about 17 cycles, `XCHG r,m` 18, `MFENCE` 78. So a claim whose line is already in the core's own cache costs about 6 ns; a claim whose line is elsewhere costs a whole hand-off, 50-250 ns. That is a 10-40x swing, which is the size of our results.
+
+### 2. A model that fits the claim results: hand-off time divided by burst length
+
+When one thread repeats the CAS before the other core's request for the cursor line is serviced, it keeps the line and each claim costs about 6 ns. When the threads alternate strictly, every claim pays a hand-off. Cost per claim is roughly (hand-off time) / (claims per burst).
+* **measured** `l2_request_g1.change_to_x` counts stores to a line the core holds shared. A CAS that follows a load of the same line produces one per hand-off, so per claim it is about 1 / burst length. Per claim: 0.22-0.55 with writers adjacent (burst about 2-5, matching the reviewer's count of 1.9), 0.01 with writers 32 lines apart (burst of 100 or more), 0.01-0.04 with no cursor at all.
+* **measured** With one cursor and many claimers the hand-offs are serialised through that one line, so total claims per second is bounded by 1 / hand-off time: 100-250 ns gives 4-10M claims/s, which is the 7-10M records/s of the per-record shared ring (`blocks_A.log`). Batching raises records per claim, not claims per second. To reach the consumer's ~100M records/s the claim has to cover at least 10-25 records, and the observed block-size knee is at 25-50 records (1-2 KB). That is consistent with a hand-off of roughly 250 ns (`blocks_B.log`).
+* This explains, with one mechanism: why fetch-add equals CAS, why `PAUSE`/back-off did not help, why a fence is only +10%, why claim batching and block claims scale, why per-producer rings scale (no shared cursor, so no hand-offs), and why per-CPU rings scale (the cursor line stays in the CPU's own cache except when a thread migrates).
+
+### 3. What sets the burst length, and the part that is still open
+
+The burst is long when the claim loop body is short. Payload stores that have to wait for a line (a cold line, or one another core holds) lengthen the body, because x86 locked instructions are ordered after earlier stores in program order (**documented** in Intel's SDM and AMD's APM; I did not re-read either this session, so I rely on Agner's note that locked instructions drain at ~17 cycles when nothing is pending and on the general rule). The Zen 2 store queue has 48 entries and the load-store unit tracks 22 outstanding misses (guide 2.12), so plain stores to missing lines overlap well, and only a locked instruction forces them to finish first.
+* **measured** With a shared cursor, throughput depends on how close the other producer's concurrent stores are (distance test: 13M adjacent, 50M at 32 lines, flat beyond; thread and process versions agree).
+* **measured, new** Without a cursor, adjacency does **not** hurt. `claim -m pre` plans slot ownership in advance (no atomics, two processes, 64-byte records written to the same 256 MiB buffer): strictly alternating lines 108M units/s, random runs of mean 2: 95M, mean 4: 94M, regular runs of 2 and 4: 69M and 117M, all with `change_to_x` of 0.01-0.04. The same interleaving of addresses is 10-14M when the slots come from a contended CAS cursor. So interleaved stores to neighbouring lines are harmless in themselves, and irregular strides are harmless in themselves, which rules out "irregular access defeats the prefetcher" (my earlier guess) and also "writes next to another core's lines are slow" as complete explanations. What hurts is neighbouring stores plus the locked cursor.
+* **documented, candidate only** AMD describes an L2 Stream prefetcher (ascending/descending sequential lines) and an L2 Up/Down prefetcher ("fetch the next or previous line for all memory accesses"), plus L1 stream, stride and region prefetchers. Intel documents the L2 streamer running up to 20 lines ahead, triggered by loads, stores and RFOs, within a 4 KB page, and a spatial prefetcher pairing 128-byte halves. If a core's prefetch brings in the neighbour core's next slot, that store needs an ownership transfer before its next locked claim can complete, which would shorten bursts, and the distance at which the effect disappears (about 20-32 lines) fits the 20-line window. But the planned-interleave test shows the same neighbouring-line pattern is harmless without the CAS, and the counters did not show extra prefetch fills at D=0 vs D=32 (hardware-prefetch fill counts were within 12%, and `perf stat` flattened the throughput difference in that run), so this is **unconfirmed**. A direct test needs the prefetchers switched off; the guest does not allow it. A host with writable prefetch MSRs, or an Intel host (where the 20-line window is documented), would settle it.
+
+### 4. The per-CPU ring plateau (60-65M) is a consumer effect
+
+* **measured** With the rings filled first and only the drain timed (`ringpercpu -D`, 4 producers, 1.5M records): one ring drains at 110-112M records/s (with or without block-claimed writes), four rings at 76-85M (per-CPU 85.5, private 79.3 with per-record claims, 76.1 with 4 KB blocks), median of 5. The consumer reads about 30% slower from several rings than from one, whatever the producers did, which matches the plateau in `blocks_A.log`.
+* **inferred** Candidates: each ring needs its own `tail` store and header line per pass; four sequential streams give the prefetchers less to work with than one; the consumer's lines for each ring come from a different producer's cache. Not tested. The ring-sweep cost measured earlier (empty rings) is a related, separate effect.
+
+### What this changes in the earlier conclusions
+* The ordering of causes is now: (1) a contended cursor line, with throughput set by hand-off time over burst length; (2) payload writes close together shortening bursts, mechanism unconfirmed; (3) the consumer's ceiling, lower when reading several rings.
+* "One ring per CPU is the answer" should read: it removes (1), but with several producers a single shared ring with 1-2 KB block claims reached higher consumer throughput in this harness (78-102M vs 60-65M), at the cost of the head-of-line latency measured in `blocks_C.log`.

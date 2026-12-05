@@ -1,0 +1,25 @@
+[drain k=4 -n 1 -B 64] proc k=4 rings=1 a=o B=64(4096B) M=0  114.27 Mrec/s  rec/batch=64.0  rec/claim=102.0  pad=0.4%  ring_changes=0
+[drain k=4 -n 1] proc k=4 rings=1 a=o B=0(0B) M=0  118.28 Mrec/s  rec/batch=64.0  rec/claim=1.0  pad=0.0%  ring_changes=0
+[drain k=4 -n 4 -a i] proc k=4 rings=4 a=i B=0(0B) M=0  81.05 Mrec/s  rec/batch=64.0  rec/claim=1.0  pad=0.0%  ring_changes=0
+[drain k=4 -n 8 -a c] proc k=4 rings=8 a=c B=0(0B) M=0  70.91 Mrec/s  rec/batch=64.0  rec/claim=1.0  pad=0.0%  ring_changes=0
+[drain k=4 -n 4 -a i -B 64] proc k=4 rings=4 a=i B=64(4096B) M=0  79.18 Mrec/s  rec/batch=64.0  rec/claim=102.0  pad=0.4%  ring_changes=0
+[drain k=4 -n 1 -B 64] proc k=4 rings=1 a=o B=64(4096B) M=0  110.68 Mrec/s  rec/batch=64.0  rec/claim=102.0  pad=0.4%  ring_changes=0
+[drain k=4 -n 1] proc k=4 rings=1 a=o B=0(0B) M=0  109.80 Mrec/s  rec/batch=64.0  rec/claim=1.0  pad=0.0%  ring_changes=0
+[drain k=4 -n 4 -a i] proc k=4 rings=4 a=i B=0(0B) M=0  79.32 Mrec/s  rec/batch=64.0  rec/claim=1.0  pad=0.0%  ring_changes=0
+[drain k=4 -n 8 -a c] proc k=4 rings=8 a=c B=0(0B) M=0  76.12 Mrec/s  rec/batch=64.0  rec/claim=1.0  pad=0.0%  ring_changes=0
+[drain k=4 -n 4 -a i -B 64] proc k=4 rings=4 a=i B=64(4096B) M=0  73.32 Mrec/s  rec/batch=64.0  rec/claim=102.0  pad=0.4%  ring_changes=0
+[drain k=4 -n 1 -B 64] proc k=4 rings=1 a=o B=64(4096B) M=0  112.03 Mrec/s  rec/batch=64.0  rec/claim=102.0  pad=0.4%  ring_changes=0
+[drain k=4 -n 1] proc k=4 rings=1 a=o B=0(0B) M=0  99.85 Mrec/s  rec/batch=64.0  rec/claim=1.0  pad=0.0%  ring_changes=0
+[drain k=4 -n 4 -a i] proc k=4 rings=4 a=i B=0(0B) M=0  77.24 Mrec/s  rec/batch=64.0  rec/claim=1.0  pad=0.0%  ring_changes=0
+[drain k=4 -n 8 -a c] proc k=4 rings=8 a=c B=0(0B) M=0  86.60 Mrec/s  rec/batch=64.0  rec/claim=1.0  pad=0.0%  ring_changes=0
+[drain k=4 -n 4 -a i -B 64] proc k=4 rings=4 a=i B=64(4096B) M=0  82.63 Mrec/s  rec/batch=64.0  rec/claim=102.0  pad=0.4%  ring_changes=0
+[drain k=4 -n 1 -B 64] proc k=4 rings=1 a=o B=64(4096B) M=0  112.49 Mrec/s  rec/batch=64.0  rec/claim=102.0  pad=0.4%  ring_changes=0
+[drain k=4 -n 1] proc k=4 rings=1 a=o B=0(0B) M=0  98.43 Mrec/s  rec/batch=64.0  rec/claim=1.0  pad=0.0%  ring_changes=0
+[drain k=4 -n 4 -a i] proc k=4 rings=4 a=i B=0(0B) M=0  82.44 Mrec/s  rec/batch=64.0  rec/claim=1.0  pad=0.0%  ring_changes=0
+[drain k=4 -n 8 -a c] proc k=4 rings=8 a=c B=0(0B) M=0  87.11 Mrec/s  rec/batch=64.0  rec/claim=1.0  pad=0.0%  ring_changes=0
+[drain k=4 -n 4 -a i -B 64] proc k=4 rings=4 a=i B=64(4096B) M=0  74.80 Mrec/s  rec/batch=64.0  rec/claim=102.0  pad=0.4%  ring_changes=0
+[drain k=4 -n 1 -B 64] proc k=4 rings=1 a=o B=64(4096B) M=0  112.21 Mrec/s  rec/batch=64.0  rec/claim=102.0  pad=0.4%  ring_changes=0
+[drain k=4 -n 1] proc k=4 rings=1 a=o B=0(0B) M=0  112.52 Mrec/s  rec/batch=64.0  rec/claim=1.0  pad=0.0%  ring_changes=0
+[drain k=4 -n 4 -a i] proc k=4 rings=4 a=i B=0(0B) M=0  73.39 Mrec/s  rec/batch=64.0  rec/claim=1.0  pad=0.0%  ring_changes=0
+[drain k=4 -n 8 -a c] proc k=4 rings=8 a=c B=0(0B) M=0  85.47 Mrec/s  rec/batch=64.0  rec/claim=1.0  pad=0.0%  ring_changes=0
+[drain k=4 -n 4 -a i -B 64] proc k=4 rings=4 a=i B=64(4096B) M=0  76.06 Mrec/s  rec/batch=64.0  rec/claim=102.0  pad=0.4%  ring_changes=0
