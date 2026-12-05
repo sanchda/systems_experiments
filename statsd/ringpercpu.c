@@ -16,6 +16,7 @@
 //        -r rate  records/s per producer (paced, busy-wait); -f us  with pacing, give up the open block (pad it) if the next record is more
 //        than this many microseconds away;  -L  per-record latency (send timestamp in the payload) printed as p50/p99/max.
 //        -D  drain mode: producers write everything first (keep -c within the rings' capacity), then only the consumer's drain is timed.
+//        -P  consumer MADV_POPULATE_WRITEs its mappings first   -v n  records per ring visit before release (default 64)   -Q  prefetch the next ring's head
 //        -O  consumer also decodes (producer, sequence) and counts out-of-order arrivals.
 #include "ring.h"
 #include <getopt.h>
@@ -25,7 +26,7 @@
 #include <sys/wait.h>
 
 #define MAXR 512
-static int drain_mode, nprod = 1, nrings = 1, plen = 24, migrate_every, ccpu = 3, pcpu[64], npcpu, blk_lines, use_threads, want_lat, check_order, flush_us = -1;
+static int consumer_populate, visit = 64, prefetch_next, drain_mode, nprod = 1, nrings = 1, plen = 24, migrate_every, ccpu = 3, pcpu[64], npcpu, blk_lines, use_threads, want_lat, check_order, flush_us = -1;
 static uint64_t total = 20000000, rmib = 8, rate;
 static char amode = 0;
 static const char *path = "/dev/shm/ringpercpu";
@@ -126,12 +127,12 @@ static int cmp64(const void *a, const void *b) { uint64_t x = *(const uint64_t *
 
 int main(int argc, char **argv) {
   int o;
-  while ((o = getopt(argc, argv, "k:n:a:c:s:l:C:M:S:B:r:f:Ltp:OD")) != -1) switch (o) {
+  while ((o = getopt(argc, argv, "k:n:a:c:s:l:C:M:S:B:r:f:Ltp:ODPv:Q")) != -1) switch (o) {
     case 'k': nprod = atoi(optarg); break; case 'n': nrings = atoi(optarg); break; case 'a': amode = optarg[0]; break;
     case 'c': total = strtoull(optarg, 0, 10); break; case 's': rmib = strtoull(optarg, 0, 10); break; case 'l': plen = atoi(optarg); break;
     case 'M': migrate_every = atoi(optarg); break; case 'S': ccpu = atoi(optarg); break; case 'B': blk_lines = atoi(optarg); break;
     case 'r': rate = strtoull(optarg, 0, 10); break; case 'f': flush_us = atoi(optarg); break; case 'L': want_lat = 1; break;
-    case 't': use_threads = 1; break; case 'p': path = optarg; break; case 'D': drain_mode = 1; break; case 'O': check_order = 1; break;
+    case 't': use_threads = 1; break; case 'p': path = optarg; break; case 'P': consumer_populate = 1; break; case 'v': visit = atoi(optarg); break; case 'Q': prefetch_next = 1; break; case 'D': drain_mode = 1; break; case 'O': check_order = 1; break;
     case 'C': for (char *t = strtok(optarg, ","); t; t = strtok(0, ",")) pcpu[npcpu++] = atoi(t); break;
     default: return 2;
   }
@@ -144,6 +145,7 @@ int main(int argc, char **argv) {
     char p[4200]; snprintf(p, sizeof p, "%s.%d", path, i); unlink(p);
     if (ring_create(&rs[i], p, rmib << 20)) { perror("ring_create"); return 1; }
   }
+  if (consumer_populate) for (int i = 0; i < nrings; i++) madvise(rs[i].data, 2 * rs[i].size, 23); // MADV_POPULATE_WRITE: no first-touch faults in the timed drain
   pid_t pid[64]; pthread_t th[64]; static uint64_t targ[64][2];
   for (int i = 0; i < nprod; i++) {
     uint64_t n = total / nprod + (i < (int)(total % nprod));
@@ -161,7 +163,8 @@ int main(int argc, char **argv) {
     uint64_t n = 0;
     for (int i = 0; i < nrings; i++) {
       ring_t *q = &rs[i]; uint64_t m = 0; const uint8_t *p;
-      while (m < 64 && (p = ring_next(q, &len))) {
+      if (prefetch_next && nrings > 1) { ring_t *nx = &rs[(i + 1) % nrings]; for (int l = 0; l < 4; l++) __builtin_prefetch(nx->data + ((nx->rtail + 64 * l) & (nx->size - 1)), 0, 0); } // warm the next ring's head while this one is processed
+      while (m < (uint64_t)visit && (p = ring_next(q, &len))) {
         m++;
         if ((len & 7) == 7) { padrecs++; continue; } // pad record (block mode)
         got++;
