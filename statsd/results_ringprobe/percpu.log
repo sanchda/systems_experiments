@@ -1,0 +1,76 @@
+[pinned shared] k=1 rings=1 M=0 W=z  13.37 Mrec/s  rec/batch=22.7  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned percpu8] k=1 rings=8 M=0 W=z  13.47 Mrec/s  rec/batch=20.9  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned shared] k=2 rings=1 M=0 W=z  7.94 Mrec/s  rec/batch=7.9  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned percpu8] k=2 rings=8 M=0 W=z  40.46 Mrec/s  rec/batch=52.3  reordered=0 (0.0000%)  ring_changes=0  active_rings=2 sleeps=0 doorbells=0
+[pinned shared] k=4 rings=1 M=0 W=z  7.78 Mrec/s  rec/batch=4.3  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned percpu8] k=4 rings=8 M=0 W=z  164.06 Mrec/s  rec/batch=64.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[pinned percpu64 k=4] k=4 rings=64 M=0 W=z  51.02 Mrec/s  rec/batch=64.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[pinned percpu256 k=4] k=4 rings=256 M=0 W=z  38.89 Mrec/s  rec/batch=64.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[migrate/1000 shared k=4] k=4 rings=1 M=1000 W=z  8.56 Mrec/s  rec/batch=3.9  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[migrate/1000 percpu8 k=4] k=4 rings=8 M=1000 W=z  66.28 Mrec/s  rec/batch=26.2  reordered=479199 (2.3960%)  ring_changes=17220  active_rings=7 sleeps=0 doorbells=0
+[migrate/10 percpu8 k=4] k=4 rings=8 M=10 W=z  2.39 Mrec/s  rec/batch=4.1  reordered=1665 (0.0833%)  ring_changes=171633  active_rings=7 sleeps=0 doorbells=0
+[migrate/1 percpu8 k=4] k=4 rings=8 M=1 W=z  0.24 Mrec/s  rec/batch=1.0  reordered=85 (0.0170%)  ring_changes=428701  active_rings=7 sleeps=0 doorbells=0
+[sleep shared k=4] k=4 rings=1 M=0 W=r  12.99 Mrec/s  rec/batch=30.3  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=79272 doorbells=273507
+[sleep percpu8 k=4] k=4 rings=8 M=0 W=r  89.63 Mrec/s  rec/batch=64.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[sleep percpu8 k=1] k=1 rings=8 M=0 W=r  34.21 Mrec/s  rec/batch=21.2  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=110148 doorbells=223196
+[pinned shared] k=1 rings=1 M=0 W=z  29.56 Mrec/s  rec/batch=3.8  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned percpu8] k=1 rings=8 M=0 W=z  31.14 Mrec/s  rec/batch=4.6  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned shared] k=2 rings=1 M=0 W=z  7.46 Mrec/s  rec/batch=2.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned percpu8] k=2 rings=8 M=0 W=z  42.04 Mrec/s  rec/batch=26.1  reordered=0 (0.0000%)  ring_changes=0  active_rings=2 sleeps=0 doorbells=0
+[pinned shared] k=4 rings=1 M=0 W=z  9.99 Mrec/s  rec/batch=3.1  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned percpu8] k=4 rings=8 M=0 W=z  117.36 Mrec/s  rec/batch=64.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[pinned percpu64 k=4] k=4 rings=64 M=0 W=z  92.85 Mrec/s  rec/batch=64.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[pinned percpu256 k=4] k=4 rings=256 M=0 W=z  60.58 Mrec/s  rec/batch=64.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[migrate/1000 shared k=4] k=4 rings=1 M=1000 W=z  15.45 Mrec/s  rec/batch=3.2  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[migrate/1000 percpu8 k=4] k=4 rings=8 M=1000 W=z  53.87 Mrec/s  rec/batch=47.6  reordered=1354620 (6.7731%)  ring_changes=17220  active_rings=7 sleeps=0 doorbells=0
+[migrate/10 percpu8 k=4] k=4 rings=8 M=10 W=z  1.88 Mrec/s  rec/batch=6.5  reordered=4586 (0.2293%)  ring_changes=171633  active_rings=7 sleeps=0 doorbells=0
+[migrate/1 percpu8 k=4] k=4 rings=8 M=1 W=z  0.25 Mrec/s  rec/batch=1.0  reordered=473 (0.0946%)  ring_changes=428701  active_rings=7 sleeps=0 doorbells=0
+[sleep shared k=4] k=4 rings=1 M=0 W=r  8.85 Mrec/s  rec/batch=20.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=158064 doorbells=541249
+[sleep percpu8 k=4] k=4 rings=8 M=0 W=r  127.75 Mrec/s  rec/batch=64.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[sleep percpu8 k=1] k=1 rings=8 M=0 W=r  17.71 Mrec/s  rec/batch=44.7  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=56111 doorbells=154517
+[pinned shared] k=1 rings=1 M=0 W=z  13.76 Mrec/s  rec/batch=22.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned percpu8] k=1 rings=8 M=0 W=z  14.35 Mrec/s  rec/batch=22.1  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned shared] k=2 rings=1 M=0 W=z  7.29 Mrec/s  rec/batch=6.6  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned percpu8] k=2 rings=8 M=0 W=z  45.66 Mrec/s  rec/batch=53.4  reordered=0 (0.0000%)  ring_changes=0  active_rings=2 sleeps=0 doorbells=0
+[pinned shared] k=4 rings=1 M=0 W=z  8.66 Mrec/s  rec/batch=3.2  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned percpu8] k=4 rings=8 M=0 W=z  94.04 Mrec/s  rec/batch=64.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[pinned percpu64 k=4] k=4 rings=64 M=0 W=z  73.71 Mrec/s  rec/batch=64.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[pinned percpu256 k=4] k=4 rings=256 M=0 W=z  52.74 Mrec/s  rec/batch=64.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[migrate/1000 shared k=4] k=4 rings=1 M=1000 W=z  7.97 Mrec/s  rec/batch=5.3  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[migrate/1000 percpu8 k=4] k=4 rings=8 M=1000 W=z  57.38 Mrec/s  rec/batch=52.3  reordered=2106971 (10.5349%)  ring_changes=17220  active_rings=7 sleeps=0 doorbells=0
+[migrate/10 percpu8 k=4] k=4 rings=8 M=10 W=z  1.77 Mrec/s  rec/batch=5.8  reordered=2333 (0.1167%)  ring_changes=171633  active_rings=7 sleeps=0 doorbells=0
+[migrate/1 percpu8 k=4] k=4 rings=8 M=1 W=z  0.24 Mrec/s  rec/batch=1.0  reordered=56 (0.0112%)  ring_changes=428701  active_rings=7 sleeps=0 doorbells=0
+[sleep shared k=4] k=4 rings=1 M=0 W=r  12.53 Mrec/s  rec/batch=32.5  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=57214 doorbells=232337
+[sleep percpu8 k=4] k=4 rings=8 M=0 W=r  219.12 Mrec/s  rec/batch=64.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[sleep percpu8 k=1] k=1 rings=8 M=0 W=r  16.73 Mrec/s  rec/batch=47.8  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=50226 doorbells=115286
+[pinned shared] k=1 rings=1 M=0 W=z  12.94 Mrec/s  rec/batch=22.9  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned percpu8] k=1 rings=8 M=0 W=z  12.80 Mrec/s  rec/batch=23.3  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned shared] k=2 rings=1 M=0 W=z  10.02 Mrec/s  rec/batch=9.6  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned percpu8] k=2 rings=8 M=0 W=z  33.95 Mrec/s  rec/batch=48.5  reordered=0 (0.0000%)  ring_changes=0  active_rings=2 sleeps=0 doorbells=0
+[pinned shared] k=4 rings=1 M=0 W=z  12.80 Mrec/s  rec/batch=27.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned percpu8] k=4 rings=8 M=0 W=z  80.06 Mrec/s  rec/batch=64.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[pinned percpu64 k=4] k=4 rings=64 M=0 W=z  52.75 Mrec/s  rec/batch=64.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[pinned percpu256 k=4] k=4 rings=256 M=0 W=z  38.81 Mrec/s  rec/batch=64.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[migrate/1000 shared k=4] k=4 rings=1 M=1000 W=z  10.82 Mrec/s  rec/batch=3.2  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[migrate/1000 percpu8 k=4] k=4 rings=8 M=1000 W=z  57.07 Mrec/s  rec/batch=32.5  reordered=781303 (3.9065%)  ring_changes=17220  active_rings=7 sleeps=0 doorbells=0
+[migrate/10 percpu8 k=4] k=4 rings=8 M=10 W=z  2.32 Mrec/s  rec/batch=4.0  reordered=1602 (0.0801%)  ring_changes=171633  active_rings=7 sleeps=0 doorbells=0
+[migrate/1 percpu8 k=4] k=4 rings=8 M=1 W=z  0.23 Mrec/s  rec/batch=1.0  reordered=41 (0.0082%)  ring_changes=428701  active_rings=7 sleeps=0 doorbells=0
+[sleep shared k=4] k=4 rings=1 M=0 W=r  9.30 Mrec/s  rec/batch=49.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=17812 doorbells=60028
+[sleep percpu8 k=4] k=4 rings=8 M=0 W=r  160.76 Mrec/s  rec/batch=63.9  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[sleep percpu8 k=1] k=1 rings=8 M=0 W=r  35.81 Mrec/s  rec/batch=13.3  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=125965 doorbells=254780
+[pinned shared] k=1 rings=1 M=0 W=z  29.61 Mrec/s  rec/batch=3.8  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned percpu8] k=1 rings=8 M=0 W=z  13.44 Mrec/s  rec/batch=22.6  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned shared] k=2 rings=1 M=0 W=z  7.39 Mrec/s  rec/batch=6.4  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned percpu8] k=2 rings=8 M=0 W=z  29.63 Mrec/s  rec/batch=31.8  reordered=0 (0.0000%)  ring_changes=0  active_rings=2 sleeps=0 doorbells=0
+[pinned shared] k=4 rings=1 M=0 W=z  7.80 Mrec/s  rec/batch=7.4  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[pinned percpu8] k=4 rings=8 M=0 W=z  59.93 Mrec/s  rec/batch=64.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[pinned percpu64 k=4] k=4 rings=64 M=0 W=z  51.40 Mrec/s  rec/batch=64.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[pinned percpu256 k=4] k=4 rings=256 M=0 W=z  43.76 Mrec/s  rec/batch=64.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[migrate/1000 shared k=4] k=4 rings=1 M=1000 W=z  8.76 Mrec/s  rec/batch=5.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=0 doorbells=0
+[migrate/1000 percpu8 k=4] k=4 rings=8 M=1000 W=z  53.84 Mrec/s  rec/batch=54.5  reordered=1905889 (9.5294%)  ring_changes=17220  active_rings=7 sleeps=0 doorbells=0
+[migrate/10 percpu8 k=4] k=4 rings=8 M=10 W=z  2.04 Mrec/s  rec/batch=6.5  reordered=3983 (0.1991%)  ring_changes=171633  active_rings=7 sleeps=0 doorbells=0
+[migrate/1 percpu8 k=4] k=4 rings=8 M=1 W=z  0.23 Mrec/s  rec/batch=1.0  reordered=95 (0.0190%)  ring_changes=428701  active_rings=7 sleeps=0 doorbells=0
+[sleep shared k=4] k=4 rings=1 M=0 W=r  6.78 Mrec/s  rec/batch=13.3  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=330273 doorbells=932230
+[sleep percpu8 k=4] k=4 rings=8 M=0 W=r  62.27 Mrec/s  rec/batch=64.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=4 sleeps=0 doorbells=0
+[sleep percpu8 k=1] k=1 rings=8 M=0 W=r  20.41 Mrec/s  rec/batch=55.0  reordered=0 (0.0000%)  ring_changes=0  active_rings=1 sleeps=23690 doorbells=55507
+finished

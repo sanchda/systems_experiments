@@ -1,0 +1,150 @@
+RUN [] k=1
+k=1 G=1 F=0 X=0 P=0 R=0 W=z  30.33 Mrec/s  rec/batch=47.1  tiny_batches=11%  sleeps=0 doorbells=0 setup_ms=61.8
+6326239,,l2_request_g1.change_to_x,1585626229,100.00,,
+9006408,,l2_request_g1.rd_blk_x,1585626229,100.00,,
+280206,,ls_refills_from_sys.ls_mabresp_lcl_cache,1585626229,100.00,,
+RUN [] k=2
+k=2 G=1 F=0 X=0 P=0 R=0 W=z  12.32 Mrec/s  rec/batch=14.1  tiny_batches=32%  sleeps=0 doorbells=0 setup_ms=50.0
+8938271,,l2_request_g1.change_to_x,5240785196,100.00,,
+21225113,,l2_request_g1.rd_blk_x,5240785196,100.00,,
+953787,,ls_refills_from_sys.ls_mabresp_lcl_cache,5240785196,100.00,,
+RUN [] k=4
+k=4 G=1 F=0 X=0 P=0 R=0 W=z  21.21 Mrec/s  rec/batch=29.4  tiny_batches=30%  sleeps=0 doorbells=0 setup_ms=49.0
+5585099,,l2_request_g1.change_to_x,4939217247,100.00,,
+17204705,,l2_request_g1.rd_blk_x,4939217247,100.00,,
+7658388,,ls_refills_from_sys.ls_mabresp_lcl_cache,4939217247,100.00,,
+RUN [-R] k=1
+k=1 G=1 F=0 X=0 P=0 R=1 W=z  31.84 Mrec/s  rec/batch=55.3  tiny_batches=5%  sleeps=0 doorbells=0 setup_ms=52.0
+6172040,,l2_request_g1.change_to_x,1513202374,100.00,,
+9151546,,l2_request_g1.rd_blk_x,1513202374,100.00,,
+292886,,ls_refills_from_sys.ls_mabresp_lcl_cache,1513202374,100.00,,
+RUN [-R] k=2
+k=2 G=1 F=0 X=0 P=0 R=1 W=z  135.04 Mrec/s  rec/batch=64.0  tiny_batches=0%  sleeps=0 doorbells=0 setup_ms=101.0
+161866,,l2_request_g1.change_to_x,932954252,100.00,,
+17431022,,l2_request_g1.rd_blk_x,932954252,100.00,,
+308055,,ls_refills_from_sys.ls_mabresp_lcl_cache,932954252,100.00,,
+RUN [-R] k=4
+k=4 G=1 F=0 X=0 P=0 R=1 W=z  95.54 Mrec/s  rec/batch=64.0  tiny_batches=0%  sleeps=0 doorbells=0 setup_ms=188.2
+30020,,l2_request_g1.change_to_x,1566368460,100.00,,
+30567635,,l2_request_g1.rd_blk_x,1566368460,100.00,,
+626369,,ls_refills_from_sys.ls_mabresp_lcl_cache,1566368460,100.00,,
+RUN [] k=1
+k=1 G=1 F=0 X=0 P=0 R=0 W=z  30.63 Mrec/s  rec/batch=54.6  tiny_batches=5%  sleeps=0 doorbells=0 setup_ms=47.7
+6067680,,l2_request_g1.change_to_x,1557822079,100.00,,
+9010569,,l2_request_g1.rd_blk_x,1557822079,100.00,,
+302166,,ls_refills_from_sys.ls_mabresp_lcl_cache,1557822079,100.00,,
+RUN [] k=2
+k=2 G=1 F=0 X=0 P=0 R=0 W=z  13.28 Mrec/s  rec/batch=11.9  tiny_batches=43%  sleeps=0 doorbells=0 setup_ms=50.6
+8605364,,l2_request_g1.change_to_x,4893576346,100.00,,
+19915373,,l2_request_g1.rd_blk_x,4893576346,100.00,,
+934441,,ls_refills_from_sys.ls_mabresp_lcl_cache,4893576346,100.00,,
+RUN [] k=4
+k=4 G=1 F=0 X=0 P=0 R=0 W=z  22.65 Mrec/s  rec/batch=46.0  tiny_batches=10%  sleeps=0 doorbells=0 setup_ms=50.2
+4751538,,l2_request_g1.change_to_x,4444270376,100.00,,
+16352008,,l2_request_g1.rd_blk_x,4444270376,100.00,,
+7494464,,ls_refills_from_sys.ls_mabresp_lcl_cache,4444270376,100.00,,
+RUN [-R] k=1
+k=1 G=1 F=0 X=0 P=0 R=1 W=z  26.80 Mrec/s  rec/batch=53.0  tiny_batches=4%  sleeps=0 doorbells=0 setup_ms=52.6
+7800898,,l2_request_g1.change_to_x,1749951240,100.00,,
+8710711,,l2_request_g1.rd_blk_x,1749951240,100.00,,
+334365,,ls_refills_from_sys.ls_mabresp_lcl_cache,1749951240,100.00,,
+RUN [-R] k=2
+k=2 G=1 F=0 X=0 P=0 R=1 W=z  121.61 Mrec/s  rec/batch=63.9  tiny_batches=0%  sleeps=0 doorbells=0 setup_ms=97.1
+210863,,l2_request_g1.change_to_x,968148783,100.00,,
+17479141,,l2_request_g1.rd_blk_x,968148783,100.00,,
+324328,,ls_refills_from_sys.ls_mabresp_lcl_cache,968148783,100.00,,
+RUN [-R] k=4
+k=4 G=1 F=0 X=0 P=0 R=1 W=z  97.24 Mrec/s  rec/batch=64.0  tiny_batches=0%  sleeps=0 doorbells=0 setup_ms=201.8
+38079,,l2_request_g1.change_to_x,1601348454,100.00,,
+29837299,,l2_request_g1.rd_blk_x,1601348454,100.00,,
+700789,,ls_refills_from_sys.ls_mabresp_lcl_cache,1601348454,100.00,,
+RUN [] k=1
+k=1 G=1 F=0 X=0 P=0 R=0 W=z  29.80 Mrec/s  rec/batch=46.6  tiny_batches=8%  sleeps=0 doorbells=0 setup_ms=49.1
+6884983,,l2_request_g1.change_to_x,1596763861,100.00,,
+9626065,,l2_request_g1.rd_blk_x,1596763861,100.00,,
+280594,,ls_refills_from_sys.ls_mabresp_lcl_cache,1596763861,100.00,,
+RUN [] k=2
+k=2 G=1 F=0 X=0 P=0 R=0 W=z  13.32 Mrec/s  rec/batch=4.1  tiny_batches=84%  sleeps=0 doorbells=0 setup_ms=47.9
+9219056,,l2_request_g1.change_to_x,4904003412,100.00,,
+24348832,,l2_request_g1.rd_blk_x,4904003412,100.00,,
+10434840,,ls_refills_from_sys.ls_mabresp_lcl_cache,4904003412,100.00,,
+RUN [] k=4
+k=4 G=1 F=0 X=0 P=0 R=0 W=z  25.77 Mrec/s  rec/batch=13.8  tiny_batches=71%  sleeps=0 doorbells=0 setup_ms=51.4
+4690366,,l2_request_g1.change_to_x,3906648176,100.00,,
+17532957,,l2_request_g1.rd_blk_x,3906648176,100.00,,
+11963836,,ls_refills_from_sys.ls_mabresp_lcl_cache,3906648176,100.00,,
+RUN [-R] k=1
+k=1 G=1 F=0 X=0 P=0 R=1 W=z  55.24 Mrec/s  rec/batch=47.9  tiny_batches=11%  sleeps=0 doorbells=0 setup_ms=50.6
+9429940,,l2_request_g1.change_to_x,974735678,100.00,,
+9450739,,l2_request_g1.rd_blk_x,974735678,100.00,,
+6788853,,ls_refills_from_sys.ls_mabresp_lcl_cache,974735678,100.00,,
+RUN [-R] k=2
+k=2 G=1 F=0 X=0 P=0 R=1 W=z  129.21 Mrec/s  rec/batch=63.3  tiny_batches=0%  sleeps=0 doorbells=0 setup_ms=99.4
+303994,,l2_request_g1.change_to_x,954774260,100.00,,
+17405917,,l2_request_g1.rd_blk_x,954774260,100.00,,
+716131,,ls_refills_from_sys.ls_mabresp_lcl_cache,954774260,100.00,,
+RUN [-R] k=4
+k=4 G=1 F=0 X=0 P=0 R=1 W=z  94.93 Mrec/s  rec/batch=64.0  tiny_batches=0%  sleeps=0 doorbells=0 setup_ms=184.0
+35932,,l2_request_g1.change_to_x,1595343733,100.00,,
+31082954,,l2_request_g1.rd_blk_x,1595343733,100.00,,
+620073,,ls_refills_from_sys.ls_mabresp_lcl_cache,1595343733,100.00,,
+RUN [] k=1
+k=1 G=1 F=0 X=0 P=0 R=0 W=z  31.97 Mrec/s  rec/batch=51.6  tiny_batches=8%  sleeps=0 doorbells=0 setup_ms=50.2
+6018155,,l2_request_g1.change_to_x,1505966237,100.00,,
+9031340,,l2_request_g1.rd_blk_x,1505966237,100.00,,
+308514,,ls_refills_from_sys.ls_mabresp_lcl_cache,1505966237,100.00,,
+RUN [] k=2
+k=2 G=1 F=0 X=0 P=0 R=0 W=z  15.08 Mrec/s  rec/batch=5.3  tiny_batches=80%  sleeps=0 doorbells=0 setup_ms=50.4
+8851381,,l2_request_g1.change_to_x,4308299903,100.00,,
+21496870,,l2_request_g1.rd_blk_x,4308299903,100.00,,
+8403302,,ls_refills_from_sys.ls_mabresp_lcl_cache,4308299903,100.00,,
+RUN [] k=4
+k=4 G=1 F=0 X=0 P=0 R=0 W=z  27.84 Mrec/s  rec/batch=21.9  tiny_batches=59%  sleeps=0 doorbells=0 setup_ms=49.1
+4186564,,l2_request_g1.change_to_x,3866592832,100.00,,
+16601777,,l2_request_g1.rd_blk_x,3866592832,100.00,,
+12403312,,ls_refills_from_sys.ls_mabresp_lcl_cache,3866592832,100.00,,
+RUN [-R] k=1
+k=1 G=1 F=0 X=0 P=0 R=1 W=z  25.96 Mrec/s  rec/batch=53.1  tiny_batches=6%  sleeps=0 doorbells=0 setup_ms=51.7
+8162921,,l2_request_g1.change_to_x,1797507428,100.00,,
+8838724,,l2_request_g1.rd_blk_x,1797507428,100.00,,
+352315,,ls_refills_from_sys.ls_mabresp_lcl_cache,1797507428,100.00,,
+RUN [-R] k=2
+k=2 G=1 F=0 X=0 P=0 R=1 W=z  134.18 Mrec/s  rec/batch=64.0  tiny_batches=0%  sleeps=0 doorbells=0 setup_ms=103.4
+138645,,l2_request_g1.change_to_x,945549867,100.00,,
+17123479,,l2_request_g1.rd_blk_x,945549867,100.00,,
+332109,,ls_refills_from_sys.ls_mabresp_lcl_cache,945549867,100.00,,
+RUN [-R] k=4
+k=4 G=1 F=0 X=0 P=0 R=1 W=z  99.96 Mrec/s  rec/batch=64.0  tiny_batches=0%  sleeps=0 doorbells=0 setup_ms=196.3
+36103,,l2_request_g1.change_to_x,1554823605,100.00,,
+30331776,,l2_request_g1.rd_blk_x,1554823605,100.00,,
+611935,,ls_refills_from_sys.ls_mabresp_lcl_cache,1554823605,100.00,,
+RUN [] k=1
+k=1 G=1 F=0 X=0 P=0 R=0 W=z  26.54 Mrec/s  rec/batch=52.6  tiny_batches=6%  sleeps=0 doorbells=0 setup_ms=47.7
+7927329,,l2_request_g1.change_to_x,1760510488,100.00,,
+9392730,,l2_request_g1.rd_blk_x,1760510488,100.00,,
+327660,,ls_refills_from_sys.ls_mabresp_lcl_cache,1760510488,100.00,,
+RUN [] k=2
+k=2 G=1 F=0 X=0 P=0 R=0 W=z  12.81 Mrec/s  rec/batch=15.3  tiny_batches=30%  sleeps=0 doorbells=0 setup_ms=51.1
+8755166,,l2_request_g1.change_to_x,5080012175,100.00,,
+21125363,,l2_request_g1.rd_blk_x,5080012175,100.00,,
+898233,,ls_refills_from_sys.ls_mabresp_lcl_cache,5080012175,100.00,,
+RUN [] k=4
+k=4 G=1 F=0 X=0 P=0 R=0 W=z  22.21 Mrec/s  rec/batch=31.8  tiny_batches=21%  sleeps=0 doorbells=0 setup_ms=49.2
+5546001,,l2_request_g1.change_to_x,4857846865,100.00,,
+17193122,,l2_request_g1.rd_blk_x,4857846865,100.00,,
+6884589,,ls_refills_from_sys.ls_mabresp_lcl_cache,4857846865,100.00,,
+RUN [-R] k=1
+k=1 G=1 F=0 X=0 P=0 R=1 W=z  26.93 Mrec/s  rec/batch=53.8  tiny_batches=5%  sleeps=0 doorbells=0 setup_ms=50.2
+8057789,,l2_request_g1.change_to_x,1740607338,100.00,,
+9041100,,l2_request_g1.rd_blk_x,1740607338,100.00,,
+302303,,ls_refills_from_sys.ls_mabresp_lcl_cache,1740607338,100.00,,
+RUN [-R] k=2
+k=2 G=1 F=0 X=0 P=0 R=1 W=z  126.06 Mrec/s  rec/batch=64.0  tiny_batches=0%  sleeps=0 doorbells=0 setup_ms=98.3
+137557,,l2_request_g1.change_to_x,945065540,100.00,,
+17652936,,l2_request_g1.rd_blk_x,945065540,100.00,,
+321079,,ls_refills_from_sys.ls_mabresp_lcl_cache,945065540,100.00,,
+RUN [-R] k=4
+k=4 G=1 F=0 X=0 P=0 R=1 W=z  97.04 Mrec/s  rec/batch=64.0  tiny_batches=0%  sleeps=0 doorbells=0 setup_ms=189.5
+44384,,l2_request_g1.change_to_x,1583458679,100.00,,
+29881656,,l2_request_g1.rd_blk_x,1583458679,100.00,,
+649515,,ls_refills_from_sys.ls_mabresp_lcl_cache,1583458679,100.00,,

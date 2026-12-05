@@ -1,0 +1,6 @@
+[l=24] k=2 G=1 F=0 X=0 P=1 W=z  11.36 Mrec/s  rec/batch=13.6  tiny_batches=34%  sleeps=0 doorbells=0 setup_ms=104.3
+[l=24 k1] k=1 G=1 F=0 X=0 P=1 W=z  20.39 Mrec/s  rec/batch=81.0  tiny_batches=24%  sleeps=0 doorbells=0 setup_ms=101.3
+[l=55] k=2 G=1 F=0 X=0 P=1 W=z  10.43 Mrec/s  rec/batch=57.7  tiny_batches=17%  sleeps=0 doorbells=0 setup_ms=96.3
+[l=55 k1] k=1 G=1 F=0 X=0 P=1 W=z  25.00 Mrec/s  rec/batch=339.9  tiny_batches=1%  sleeps=0 doorbells=0 setup_ms=91.4
+[l=119] k=2 G=1 F=0 X=0 P=1 W=z  10.49 Mrec/s  rec/batch=47.4  tiny_batches=8%  sleeps=0 doorbells=0 setup_ms=92.3
+[l=119 k1] 
